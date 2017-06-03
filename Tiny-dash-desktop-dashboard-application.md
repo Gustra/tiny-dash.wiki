@@ -1,1 +1,0 @@
-Tiny-dash in a simple monitoring dashboard application for your desktop. The purpose is to be able to monitor a lot of sensors with just a glance, like having a radiator screen, but on the desktop instead.

@@ -177,7 +177,7 @@ values of these types in any order, but it can only show one at a time:
   program: ['echo', '0.99']
 ```
 
-[ [[images/lamp-colors.png|alt=Lamp colors]] ](shots/lamp-colors-250x80.config)
+[![Colored lamp](images/lamp-colors.png)](shots/lamp-colors-250x80.config)
 
 It can have one of two `shape`s: `round` (default) or `square`:
 
